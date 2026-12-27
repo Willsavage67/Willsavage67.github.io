@@ -1,0 +1,20 @@
+{
+  "name": "cadcam",
+  "version": "1.0.0",
+  "description": "CAD&CAM Design Studio - Thoughtful design, made real",
+  "type": "module",
+  "scripts": {
+    "dev": "echo 'Static site - open index.html in browser'",
+    "build": "echo 'Static site - no build step required'"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  },
+  "keywords": [
+    "cad",
+    "design",
+    "3d-modeling"
+  ],
+  "author": "",
+  "license": "ISC"
+}
